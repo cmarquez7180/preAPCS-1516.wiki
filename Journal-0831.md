@@ -1,0 +1,1 @@
+Hazing is another word for bulling. It's never right to make someone feel like they do not belong. I have not seen hazing in computer science, but I have only been in this class for one day.When people are an expert and teaching it to someone else, and calls them dumb for not knowing (That could be a cause of them forgetting how hard it was to learn that subject).
