@@ -1,0 +1,1 @@
+The algorithmic art I will make will be colorful with many different shapes. It will look like a scene from "Treasure Planet" or an aurora I haven't decided yet. Which ever one I decide with it will be pretty!
